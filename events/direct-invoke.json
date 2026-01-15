@@ -1,0 +1,57 @@
+{
+  "version": "2.0",
+  "routeKey": "$default",
+  "rawPath": "/",
+  "rawQueryString": "",
+  "headers": {
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "content-length": "0",
+    "host": "lambda-url-id.lambda-url.us-east-1.on.aws",
+    "user-agent": "curl/7.64.1",
+    "x-amzn-trace-id": "Root=1-62f25a80-0d3e0123456789abcdef0123",
+    "x-forwarded-proto": "https",
+    "x-forwarded-port": "443"
+  },
+  "requestContext": {
+    "accountId": "anonymous",
+    "apiId": "lambda-url-id",
+    "authentication": null,
+    "authorizer": {
+      "iam": {
+        "accessKey": null,
+        "accountId": null,
+        "callerId": null,
+        "cognitoIdentity": null,
+        "principalOrgId": null,
+        "userArn": null,
+        "userId": null
+      }
+    },
+    "domainName": "lambda-url-id.lambda-url.us-east-1.on.aws",
+    "domainPrefix": "lambda-url-id",
+    "external_interfaces": {
+      "method": "POST",
+      "path": "/",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "123.123.123.123",
+      "userAgent": "curl/7.64.1"
+    },
+    "http": {
+      "method": "POST",
+      "path": "/",
+      "protocol": "HTTP/1.1",
+      "sourceIp": "123.123.123.123",
+      "userAgent": "curl/7.64.1"
+    },
+    "requestId": "12345678-1234-1234-1234-123456789012",
+    "routeKey": "$default",
+    "stage": "$default",
+    "time": "09/Aug/2022:14:25:36 +0000",
+    "timeEpoch": 1660054536789
+  },
+  "body": "{\"message\":\"Hello from direct invocation!\",\"timestamp\":\"2022-08-09T14:25:36.789Z\",\"data\":{\"userId\":\"user123\",\"action\":\"process_data\",\"metadata\":{\"source\":\"batch_job\",\"priority\":\"high\"}}}",
+  "pathParameters": null,
+  "isBase64Encoded": false,
+  "stageVariables": null
+}

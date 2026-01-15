@@ -1,0 +1,21 @@
+{
+  "name": "sample-lambda-project",
+  "version": "1.0.0",
+  "description": "A sample AWS Lambda project with Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "deploy": "aws lambda update-function-code --function-name sample-lambda --zip-file fileb://function.zip",
+    "package": "zip -r function.zip index.js node_modules/",
+    "local-test": "node test-local.js"
+  },
+  "keywords": ["aws", "lambda", "serverless", "nodejs"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "aws-sdk": "^2.1691.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
